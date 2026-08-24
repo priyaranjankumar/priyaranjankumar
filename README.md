@@ -1,15 +1,14 @@
-<h1 align="center">Hi 👋, I'm Priya Ranjan Kumar</h1>
+<h1 align="center">Hi 👋, I'm Priyaranjan Kumar</h1>
 <h3 align="center">Tinkerer, Developer and Learner!</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=priyaranjankumar&label=Profile%20views&color=0e75b6&style=flat" alt="priyaranjankumar" /> </p>
 
-- 🌱 I’m currently learning and working with **JAVA, SPRINGBOOT, REXX, SHELL SCRIPTS, C, POWERSHELL, DB2,MongoDB ...**
+- 🌱 I’m currently learning and working with **PYTHON, FASTAPI, ELASTIC, KAFKA, SHELL SCRIPTS...**
 
 - 👨‍💻 All of my projects are available at [github.com/priyaranjankumar](github.com/priyaranjankumar)
 
 - 📝 Find my articles on [https://dev.to/priyaranjankumar](https://dev.to/priyaranjankumar)
 
-- 📫 How to reach me **mishrasubham00@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
