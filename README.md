@@ -2,10 +2,12 @@
 
 <img align="right" src="./desk.svg" width="27%" alt="A terminal, two mini PCs and a plant">
 
-I’m a software engineer in India. I help customers deploy and troubleshoot applications at ACL Digital.
+I’m a backend engineer in Pune, India. I work on network discovery and monitoring software, mostly with Python, Kafka, Elasticsearch and Linux.
 
-Outside work, I run a small Proxmox lab and build tools for it. [homelab-cli](https://github.com/priyaranjankumar/homelab-cli) helps me check storage and container mounts. [m920q-fanctl](https://github.com/priyaranjankumar/m920q-fanctl) controls the fan on a ThinkCentre M920q.
+I run a small Proxmox lab at home. I use [homelab-cli](https://github.com/priyaranjankumar/homelab-cli) to check container mounts and permissions, and [Download Gateway](https://github.com/priyaranjankumar/DownloadGateway) to manage aria2 downloads from a browser.
 
-I also built [Expensy](https://github.com/priyaranjankumar/expensy) to track spending and monthly budgets.
+On the desktop, [Dynamic Workspace Launcher](https://github.com/priyaranjankumar/dynamic-workspace-launcher) opens each new app in its own GNOME workspace.
+
+I also keep a collection of [programming wallpapers](https://github.com/priyaranjankumar/Cool-Programming-Wallpapers).
 
 [Portfolio](https://priyaranjankumar.github.io/) · [LinkedIn](https://www.linkedin.com/in/priya-ranjan-kumar/) · [DEV](https://dev.to/priyaranjankumar)
