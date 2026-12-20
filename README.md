@@ -1,17 +1,11 @@
-<h1 align="center">Hi 👋, I'm Priyaranjan Kumar</h1>
-<h3 align="center">Tinkerer, Developer and Learner!</h3>
+<img align="right" src="./desk.svg" width="27%" alt="A terminal, two mini PCs and a plant">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=priyaranjankumar&label=Profile%20views&color=0e75b6&style=flat" alt="priyaranjankumar" /> </p>
+## Hi, I’m Priya Ranjan Kumar
 
-- 🌱 I’m currently learning and working with **PYTHON, FASTAPI, ELASTIC, KAFKA, SHELL SCRIPTS...**
+I’m a software engineer in India. I help customers deploy and troubleshoot applications at ACL Digital.
 
-- 👨‍💻 All of my projects are available at [github.com/priyaranjankumar](github.com/priyaranjankumar)
+Outside work, I run a small Proxmox lab and build tools for it. [homelab-cli](https://github.com/priyaranjankumar/homelab-cli) helps me check storage and container mounts. [m920q-fanctl](https://github.com/priyaranjankumar/m920q-fanctl) controls the fan on a ThinkCentre M920q.
 
-- 📝 Find my articles on [https://dev.to/priyaranjankumar](https://dev.to/priyaranjankumar)
+I also built [Expensy](https://github.com/priyaranjankumar/expensy) to track spending and monthly budgets.
 
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/priyaranjankumar" target="blank"><img align="center" src="https://cdn.simpleicons.org/dev.to/05CC47" alt="priyaranjankumar" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/priya-ranjan-kumar" target="blank"><img align="center" src="https://cdn.simpleicons.org/linkedin" alt="priya-ranjan-kumar" height="30" width="40" /></a>
-</p>
+[Portfolio](https://priyaranjankumar.github.io/) · [LinkedIn](https://www.linkedin.com/in/priya-ranjan-kumar/) · [DEV](https://dev.to/priyaranjankumar)
