@@ -1,6 +1,6 @@
-<img align="right" src="./desk.svg" width="27%" alt="A terminal, two mini PCs and a plant">
-
 ## Hi, I’m Priya Ranjan Kumar
+
+<img align="right" src="./desk.svg" width="27%" alt="A terminal, two mini PCs and a plant">
 
 I’m a software engineer in India. I help customers deploy and troubleshoot applications at ACL Digital.
 
